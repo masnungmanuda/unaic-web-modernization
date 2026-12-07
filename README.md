@@ -1,9 +1,9 @@
 # Universitas Al-Irsyad Cilacap (UNAIC) — Institutional Web Modernization
 
-[![Node.js](https://img.shields.io/badge/Node.js-20.x_LTS-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![React](https://img.shields.io/badge/React-Modern_UI-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-Strict_Mode-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Live Site](https://img.shields.io/badge/Live_Website-universitasalirsyad.ac.id-0A2540?logo=googlechrome&logoColor=white)](https://universitasalirsyad.ac.id)
+[![Node.js](https://flat.badgen.net/badge/Node.js/20.x%20LTS/339933?icon=terminal)](https://nodejs.org/)
+[![React](https://flat.badgen.net/badge/React/Modern%20UI/087EA4?icon=react)](https://react.dev/)
+[![TypeScript](https://flat.badgen.net/badge/TypeScript/Strict%20Mode/3178C6?icon=typescript)](https://www.typescriptlang.org/)
+[![Live Site](https://flat.badgen.net/badge/Live%20Website/universitasalirsyad.ac.id/0A2540?icon=chrome)](https://universitasalirsyad.ac.id)
 
 > **Live Production Website:** [https://universitasalirsyad.ac.id](https://universitasalirsyad.ac.id)
 
