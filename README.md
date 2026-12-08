@@ -15,7 +15,7 @@ This repository documents the end-to-end engineering case study and system archi
 
 As the university scaled its academic programs and digital admissions (PMB) initiatives, its public web presence needed to evolve from a static brochure site into a reliable, bilingual, conversion-focused platform. Beyond modernizing the visual experience, the rebuild prioritized strict security hygiene, search engine equity preservation across thousands of legacy URLs, and real-time operational visibility.
 
-I designed, built, migrated, hardened, and deployed the entire system as the **Sole Developer**—owning every layer from database modeling and custom CMS workflows to production server security and post-launch monitoring.
+I designed, built, migrated, hardened, and deployed the entire ecosystem as the **Sole Developer & Head of Web Management** (**1 main website + 14 subdomains = 15 websites migrated and maintained end-to-end**)—owning every layer from database modeling and custom CMS workflows to production server security and post-launch monitoring.
 
 ---
 
@@ -75,6 +75,7 @@ I executed this project independently across the full software development lifec
 - **Full-Stack Implementation:** Built all public interfaces, the custom CMS dashboard, the PMB Smart Matchmaker engine, and server-side API endpoints.
 - **Content & SEO Migration:** Audited legacy WordPress content, mapped thousands of historical URLs, implemented `301` redirects, and verified search engine indexing.
 - **Build, Deployment & Security:** Engineered the production build/packaging workflow, configured SSL/security headers, implemented rate limiting and backup routines, and maintained live production uptime.
+- **Multi-Site Ecosystem Management:** Migrated & maintain 14 faculty / study program / unit subdomains from WordPress to modern stack, all indexed in Google Search Console.
 
 ---
 
@@ -83,6 +84,34 @@ I executed this project independently across the full software development lifec
 - [`ARCHITECTURE.md`](./ARCHITECTURE.md) — System architecture diagram, frontend/backend design, WordPress migration strategy, security hardening, and deployment workflow.
 - [`docs/PMB-FEATURE.md`](./docs/PMB-FEATURE.md) — Technical breakdown and conversion rationale behind the PMB Smart Matchmaker & Tuition Simulator.
 - [`docs/MIGRATION-CHECKLIST.md`](./docs/MIGRATION-CHECKLIST.md) — The production checklist used to audit content, map URLs, test 404s, benchmark performance, and verify security.
+
+---
+
+## Ecosystem I Manage (14 Subdomains)
+
+Migrated 14 faculty, study program, and unit websites from WordPress to the same modern stack. The main website has full features (PMB Smart Matchmaker, AI News Studio, Analytics), while subdomains use a lightweight standardized template for fast maintenance, consistent branding, and SEO performance. This prioritization keeps 15 websites maintainable by a single developer.
+
+**Faculties:**
+- fikes.universitasalirsyad.ac.id
+- feb.universitasalirsyad.ac.id
+- fastek.universitasalirsyad.ac.id
+
+**Study Programs:**
+- bisnisdigital.universitasalirsyad.ac.id
+- d3farmasi.universitasalirsyad.ac.id
+- d3keperawatan.universitasalirsyad.ac.id
+- fisioterapi.universitasalirsyad.ac.id
+- informatika.universitasalirsyad.ac.id
+- kewirausahaan.universitasalirsyad.ac.id
+- ners.universitasalirsyad.ac.id
+- s1kebidanan.universitasalirsyad.ac.id
+- s1keperawatan.universitasalirsyad.ac.id
+
+**Units:**
+- lppm.universitasalirsyad.ac.id (backend)
+- ppkptunaic.universitasalirsyad.ac.id
+
+All 14 subdomains + main website are indexed in Google Search Console and actively maintained.
 
 ---
 
